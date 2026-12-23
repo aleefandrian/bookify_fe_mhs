@@ -68,7 +68,7 @@ class _AddReviewPageState extends State<AddReviewPage> {
                   items: [1, 2, 3, 4, 5]
                       .map(
                         (e) =>
-                            DropdownMenuItem(value: e, child: Text('⭐ $e / 5')),
+                            DropdownMenuItem(value: e, child: Text('⭐ $e')),
                       )
                       .toList(),
                   onChanged: (val) {

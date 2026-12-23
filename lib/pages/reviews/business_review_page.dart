@@ -191,6 +191,18 @@ class BusinessReviewsPage extends StatelessWidget {
                                         ),
                                         const SizedBox(width: 8),
                                         IconButton(
+                                          icon: const Icon(
+                                            Icons.schedule_outlined,
+                                          ),
+                                          onPressed: () {
+                                            context.pushNamed(
+                                              Routes.schedules,
+                                              extra: biz.id,
+                                            );
+                                          },
+                                        ),
+                                        const SizedBox(width: 8),
+                                        IconButton(
                                           icon: const Icon(Icons.comment),
                                           tooltip: 'Tulis Review',
                                           onPressed: () {
